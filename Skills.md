@@ -1,2 +1,3 @@
-- WebGL(JavaScript graphics API)
-- 3D Math and Graphics
+- Language: Javascript, WebGL(JavaScript graphics API)
+- Concepts: 3D Math and Graphics
+- Tools: Linux, Git
