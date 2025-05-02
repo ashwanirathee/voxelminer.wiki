@@ -1,3 +1,3 @@
-- Language: Javascript, WebGL(JavaScript graphics API)
-- Concepts: 3D Math and Graphics
-- Tools: Linux, Git
+- Language: Javascript, WebGL, Bash
+- Concepts: 3D Math(Linear Algebra, Matrices, Rotation), Statistics, Probability and Graphics
+- Tools: Linux, Git, Github Actions, Three.js
